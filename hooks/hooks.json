@@ -1,0 +1,17 @@
+{
+  "description": "Lance ESLint sur un fichier JavaScript juste après que Claude l'a modifié, et renvoie les erreurs à Claude pour qu'il les corrige.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/lint-on-edit.js\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
