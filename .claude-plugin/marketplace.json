@@ -1,0 +1,18 @@
+{
+  "name": "zakaria-plugins",
+  "owner": {
+    "name": "zakariaanouarp-source"
+  },
+  "metadata": {
+    "description": "Plugins Claude Code de ZAKARIA.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "qualite-code",
+      "source": "./",
+      "description": "Revue, repérage des trous de tests et écriture des tests manquants pour une API Express, orchestrés en un seul workflow.",
+      "version": "0.1.0"
+    }
+  ]
+}

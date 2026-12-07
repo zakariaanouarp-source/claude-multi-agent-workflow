@@ -1,0 +1,11 @@
+{
+  "name": "qualite-code",
+  "version": "0.1.0",
+  "description": "Workflow multi-agents de qualité de code pour une API Express : revue des conventions, repérage des routes non testées, écriture des tests manquants et lint automatique après chaque modification.",
+  "author": {
+    "name": "zakariaanouarp-source"
+  },
+  "repository": "https://github.com/zakariaanouarp-source/claude-multi-agent-workflow",
+  "license": "MIT",
+  "keywords": ["code-quality", "review", "tests", "eslint", "express", "multi-agent"]
+}
